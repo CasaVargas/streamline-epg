@@ -1,6 +1,6 @@
 # streamline-epg
 
-EPG source manifest for [Streamline](https://github.com/CasaVargas/Streamline), served as a
+EPG source manifest for [Cathode TV](https://cathodetv.app) (formerly Streamline), served as a
 static file at **https://epg.getstreamline.tv/manifest.json**.
 
 The app fetches this at most once every 24 h, and falls back to a copy bundled in the app
@@ -10,7 +10,7 @@ unresolvable host costs milliseconds, not a stalled launch.
 
 ## Why this exists
 
-Streamline picks EPG feeds for a lineup with no user configuration. Keeping the registry
+Cathode TV picks EPG feeds for a lineup with no user configuration. Keeping the registry
 outside the app means a feed going dark can be routed around without shipping an update.
 
 ## Schema
